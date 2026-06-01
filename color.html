@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>YOU SINSA - Color Match</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 30px;
+            background: #fff;
+        }
+        th, td {
+            border: 1px solid #00311E;
+            padding: 20px;
+            text-align: center;
+        }
+        th {
+            background-color: #00311E;
+            color: #FEF7E5;
+        }
+        .color-circle {
+            width: 40px;
+            height: 40px;
+            display: inline-block;
+            border-radius: 50%;
+            border: 1px solid #ccc;
+            vertical-align: middle;
+            margin-right: 8px;
+        }
+        .flex-colors {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo"><a href="index.html">YOU SINSA</a></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="color.html">Color Match</a>
+            <a href="snap.html">Snap</a>
+            <a href="mypage.html">My Page</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>패린이를 위한 추천 색조합 가이드</h2>
+        <p style="text-align: center;">메인 컬러를 기준으로 실패하지 않는 조화로운 서브 컬러 매칭 맵입니다.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 30%;">기준 메인 컬러</th>
+                    <th style="width: 70%;">추천 서브 컬러 조합</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <span class="color-circle" style="background-color: #0044ff;"></span>
+                        <strong>딥블루</strong>
+                    </td>
+                    <td>
+                        <div class="flex-colors">
+                            <span class="color-circle" style="background-color: #ffffff;" title="화이트"></span>
+                            <span class="color-circle" style="background-color: #f5f5dc;" title="아이보리"></span>
+                            <span class="color-circle" style="background-color: #808080;" title="그레이"></span>
+                            <span class="color-circle" style="background-color: #ffcc00;" title="옐로우"></span>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <span class="color-circle" style="background-color: #ff0000;"></span>
+                        <strong>레드</strong>
+                    </td>
+                    <td>
+                        <div class="flex-colors">
+                            <span class="color-circle" style="background-color: #1a4360;" title="네이비"></span>
+                            <span class="color-circle" style="background-color: #e6d7b8;" title="베이지"></span>
+                            <span class="color-circle" style="background-color: #222222;" title="차콜"></span>
+                            <span class="color-circle" style="background-color: #009944;" title="그린"></span>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <span class="color-circle" style="background-color: #e6d7b8;"></span>
+                        <strong>베이지</strong>
+                    </td>
+                    <td>
+                        <div class="flex-colors">
+                            <span class="color-circle" style="background-color: #0a1931;" title="다크네이비"></span>
+                            <span class="color-circle" style="background-color: #5c7893;" title="소라색"></span>
+                            <span class="color-circle" style="background-color: #000000;" title="블랙"></span>
+                            <span class="color-circle" style="background-color: #8b5a2b;" title="브라운"></span>
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <footer>
+        <p>팀 프로젝트: 최민서 이은우 유혜원 서호준 | © 2026 YOU SINSA</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>YOU SINSA - Snap</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .snap-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+        .snap-card {
+            border: 1px solid #00311E;
+            background: #fff;
+            overflow: hidden;
+            text-align: center;
+        }
+        .snap-img-placeholder {
+            width: 100%;
+            height: 300px;
+            background-color: #e2e2e2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        .snap-info {
+            padding: 10px;
+            font-size: 14px;
+            background-color: #FEF7E5;
+            border-top: 1px solid #00311E;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo"><a href="index.html">YOU SINSA</a></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="color.html">Color Match</a>
+            <a href="snap.html">Snap</a>
+            <a href="mypage.html">My Page</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>스트리트 패션 스냅</h2>
+        <p style="text-align: center; margin-bottom: 40px;">현실적인 핏과 색조합 팁을 유저들의 스냅샷에서 찾아보세요.</p>
+        
+        <div class="snap-grid">
+            <div class="snap-card">
+                <div class="snap-img-placeholder">User Snap Image 1</div>
+                <div class="snap-info">@hong_gd · 175cm</div>
+            </div>
+            <div class="snap-card">
+                <div class="snap-img-placeholder">User Snap Image 2</div>
+                <div class="snap-info">@kim_style · 162cm</div>
+            </div>
+            <div class="snap-card">
+                <div class="snap-img-placeholder">User Snap Image 3</div>
+                <div class="snap-info">@lee_sinsa · 181cm</div>
+            </div>
+            <div class="snap-card">
+                <div class="snap-img-placeholder">User Snap Image 4</div>
+                <div class="snap-info">@park_fashion · 168cm</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>팀 프로젝트: 최민서 이은우 유혜원 서호준 | © 2026 YOU SINSA</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>YOU SINSA - Products</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        .product-card {
+            border: 1px solid #00311E;
+            padding: 15px;
+            text-align: center;
+            background: rgba(255,255,255,0.2);
+        }
+        .product-img-placeholder {
+            width: 100%;
+            height: 250px;
+            background-color: #fff;
+            border: 1px solid #00311E;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+        }
+        .price {
+            margin: 10px 0;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo"><a href="index.html">YOU SINSA</a></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="color.html">Color Match</a>
+            <a href="snap.html">Snap</a>
+            <a href="mypage.html">My Page</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>전체 상품 목록</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-img-placeholder">상의 (TOP)</div>
+                <h3>클래식 니트 베스트</h3>
+                <p class="price">₩ 39,000</p>
+                <button onclick="alert('장바구니에 담겼습니다!')">장바구니 담기</button>
+            </div>
+            <div class="product-card">
+                <div class="product-img-placeholder">하의 (BOTTOM)</div>
+                <h3>벌룬 카고 팬츠</h3>
+                <p class="price">₩ 45,000</p>
+                <button onclick="alert('장바구니에 담겼습니다!')">장바구니 담기</button>
+            </div>
+            <div class="product-card">
+                <div class="product-img-placeholder">모자 (HEADWEAR)</div>
+                <h3>빈티지 데님 캠프캡</h3>
+                <p class="price">₩ 29,000</p>
+                <button onclick="alert('장바구니에 담겼습니다!')">장바구니 담기</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>팀 프로젝트: 최민서 이은우 유혜원 서호준 | © 2026 YOU SINSA</p>
+    </footer>
+
+</body>
+</html>
